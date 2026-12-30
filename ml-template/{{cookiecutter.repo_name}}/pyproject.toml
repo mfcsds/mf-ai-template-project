@@ -1,0 +1,12 @@
+[project]
+name = "{{ cookiecutter.project_slug.replace('_', '-') }}"
+version = "0.1.0"
+description = "{{ cookiecutter.description }}"
+requires-python = ">={{ cookiecutter.python_version }}"
+dependencies = [
+    "joblib",
+    "scikit-learn",
+{% if cookiecutter.pakai_notebook %}
+    "jupyterlab",
+{% endif %}
+]

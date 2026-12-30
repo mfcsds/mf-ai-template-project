@@ -1,0 +1,21 @@
+{
+  "project_name": "Klasifikasi Iris",
+  "repo_name": "{{ cookiecutter.project_name.lower().replace(' ', '-').replace('_', '-') }}",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+  "author": "Nama Anda",
+  "description": "Proyek machine learning",
+  "python_version": ["3.12", "3.11"],
+  "model": ["random_forest", "logistic_regression"],
+  "pakai_notebook": true,
+  "_jinja2_env_vars": { "trim_blocks": true, "lstrip_blocks": true },
+  "__prompts__": {
+    "project_name": "Nama proyek",
+    "repo_name": "Nama folder proyek",
+    "project_slug": "Nama modul Python",
+    "author": "Nama pembuat",
+    "description": "Deskripsi singkat",
+    "python_version": "Versi Python",
+    "model": "Jenis model",
+    "pakai_notebook": "Pakai Jupyter notebook?"
+  }
+}
